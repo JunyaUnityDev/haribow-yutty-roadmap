@@ -824,7 +824,7 @@ document.getElementById("practiceBtn").onclick=function(){if(DEMO){showDemoToast
 document.getElementById("backBtn").onclick=()=>{const a=getLog();if(a.length>0){const k=STEPS[a.length-1].key;a.pop();saveLog(a);gasSave(k,false);}animToday(render);};
 document.getElementById("demo-toast-close").addEventListener("click",hideDemoToast);
 if(DEMO){
-  ["submitBtnNoRope","submitBtnRope"].forEach(function(id){var el=document.getElementById(id);if(!el)return;el.addEventListener("click",function(e){e.preventDefault();showDemoToast("実際はここでLINEが開き、動画をJUNYAに直接提出できます。提出後にJUNYAから個別フィードバックが届きます。");});});
+  ["submitBtnNoRope","submitBtnRope"].forEach(function(id){var el=document.getElementById(id);if(!el)return;el.addEventListener("click",function(e){e.preventDefault();showDemoToast("実際はここでLINEが開き、この技の動画をそのまま提出できます。HARIBOWが見て、合格／もう一歩をお返しします。");});});
 }
 document.querySelectorAll(".submitCode").forEach(function(el){
   el.addEventListener("click",function(){
